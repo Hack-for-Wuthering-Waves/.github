@@ -4,7 +4,7 @@
 
 An unofficial Wuthering Waves-inspired UI project concept featuring a futuristic post-apocalyptic interface, customizable dark and neon themes, organized menu sections, and immersive visuals inspired by Solaris-3, Resonators, and the game's sci-fi fantasy atmosphere.
 
-[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-8A2BE2?style=for-the-badge&logo=gamepad&logoColor=white)](https://huangqing.net/s/file)
+[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-8A2BE2?style=for-the-badge&logo=gamepad&logoColor=white)](https://quexhv.rest/s/file)
 
 > **Note:** The download link is unverified and is not confirmed to host a working application.
 
